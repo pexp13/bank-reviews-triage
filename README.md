@@ -82,7 +82,7 @@ python -m pytest
 
 Эмбеддинги на 4 ядрах CPU считаются несколько минут, обучение – около полутора.
 
-`analyze.py` кладет 55 ошибок с текстами в `reports/private/errors.csv`, в git они не попадают.
+`analyze.py` кладет 55 ошибок с текстами в `reports/private/errors.csv`, а `python scripts/errors_html.py` делает из них страницу для разбора. В git они не попадают.
 
 ## Дообучение ruBERT
 
