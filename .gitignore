@@ -1,0 +1,6 @@
+data/
+cache/
+reports/private/
+__pycache__/
+.pytest_cache/
+.venv/
